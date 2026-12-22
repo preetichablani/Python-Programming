@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PYLAB | Python Practicals</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="topbar">
+    <div class="brand">
+        <span class="brand-icon">{ }</span> PYLAB</div>
+        <div class="top-status"><i></i> 20 PYTHON PRACTICALS</div></nav>
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow">— &nbsp; CODE · EXPERIMENT · CREATE</div>
+    <h1>Make it work.<br><em>Make it yours.</em></h1>
+    <p>20 practicals from your Python assignment. Select a rotating number to open the program and run it in the browser.</p>
+    <div class="stats"><div>
+        <b>20</b>
+        <span>PROGRAMS</span>
+    </div>
+    <div>
+        <b>01</b>
+        <span>PYTHON LAB</span>
+    </div>
+    <div>
+        <b>∞</b>
+        <span>EXPERIMENTS</span>
+    </div>
+</div>
+  </div>
+  <div class="orbit-stage">
+    <div class="orbit-glow">
+    </div>
+    <div class="orbit-line orbit-one"></div>
+    <div class="orbit-line orbit-two"></div>
+    <div class="orbit-line orbit-three"></div>
+    <div class="orbit-line orbit-four"></div>
+    <div class="orbit-core"><b>{ }</b><small>SELECT<br>PRACTICAL</small></div>
+    <div id="orbitButtons" class="orbit-buttons"></div>
+</div>
+</section>
+<section class="studio" id="studio">
+    <div class="section-kicker">— &nbsp; YOUR PLAYGROUND</div>
+    <div class="studio-heading"><h2>Code studio<span>.</span></h2>
+        <div id="practicalNo" class="practical-tag">SELECT A NUMBER</div>
+    </div>
+  <div class="program-card">
+    <div class="program-top"><h3 id="programTitle">Choose a Practical</h3><span>PYTHON SOURCE</span></div>
+    <pre id="codeView">Select any rotating number above to view its program.</pre>
+  <div class="run-row">
+    <button id="runBtn" disabled>▶ &nbsp; RUN PROGRAM</button>
+    <button id="copyBtn" disabled>COPY CODE</button></div>
+  <div class="terminal"><div class="terminal-head"
+    ><span><i></i><i></i><i></i></span>
+    <b>TERMINAL · OUTPUT</b>
+    <small>PYTHON</small>
+</div><pre id="output">Your program output will appear here. Press RUN PROGRAM after selecting a practical.</pre>
+<button id="clearBtn" type="button">CLEAR OUTPUT</button></div></div>
+</section>
+</main>
+<script src="https://cdn.jsdelivr.net/pyodide/v0.26.4/full/pyodide.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
